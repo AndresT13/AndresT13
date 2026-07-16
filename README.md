@@ -46,11 +46,9 @@ Ingeniero de Sistemas con más de 5 años de experiencia especializado en el dis
 ---
 
 
-## 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AndresT13&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Jaime's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndresT13&layout=compact&theme=radical" alt="Jaime's top languages" />
-</p>****
+## 💻 Mi Enfoque
+Comprometido con la calidad del software y la automatización. Trabajo bajo arquitecturas seguras y escalables. 
+Puedes ver mi actividad pública y proyectos destacados en mis repositorios principales.
 
 ---
 
