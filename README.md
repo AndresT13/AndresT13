@@ -39,7 +39,7 @@ Ingeniero de Sistemas con más de 5 años de experiencia especializado en el dis
 ## 🎓 Formación y Certificaciones
 * **Ingeniería de Sistemas** - Universidad EAN (2023-2026)
 * **Tecnología en Desarrollo de Software** - Uniagustiniana (Finalizado 2018)
-* **Diplomado en DevOps** - En curso (100h, 2026)
+* **Diplomado en DevOps** - Finalizado (100h, 2026)
 * **Diplomado en Arquitectura de Software** - Universidad EAN (2024)
 * **Diplomado en Administración Pública** - ESAP (80h, 2018)
 
