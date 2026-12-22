@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 from urllib.request import urlopen
 
@@ -20,7 +21,6 @@ curated = {
     "WebFLux"
   ],
   "Apache Kafka": [
-    "curso-kafka-spring",
     "example-kafka"
   ],
   "Quarkus and React": [
@@ -31,8 +31,6 @@ curated = {
     "SPA-Angular",
     "Angular-user",
     "form-angular",
-    "Angular-Calculadora",
-    "Calcuadora-Angular",
     "ANGULAR",
     "Angular8C"
   ],
@@ -93,6 +91,11 @@ curated = {
     "prueba-backend",
     "prueba-frontend",
     "prueba_nexos"
+  ],
+  "Project outlines": [
+    "Angular-Calculadora",
+    "Calcuadora-Angular",
+    "curso-kafka-spring"
   ]
 }
 topics = {"spring-ai":"Spring AI", "spring-batch":"Spring Batch", "angular":"Angular",
@@ -105,18 +108,24 @@ def render(repos):
     if not public:
         raise ValueError("Empty inventory")
     groups = {key:[n for n in names if n in public] for key,names in curated.items()}
+    curated_names = {n for names in groups.values() for n in names}
     for name,r in sorted(public.items()):
-        if any(name in names for names in groups.values()):
+        if name in curated_names:
             continue
         tags = set(r.get("topics", []))
         slug = name.lower().replace("_", "-")
-        group = next((v for k,v in topics.items() if k in tags or k in slug.split(".") or slug.startswith(k+"-")), None)
+        group = next((v for k,v in topics.items() if k in tags or re.search(r"(?:^|[-.])" + re.escape(k) + r"(?:$|[-.])", slug)), None)
         if not group and r.get("language") == "Java":
             group = "Java and Spring Boot"
         groups.setdefault(group or "Other projects", []).append(name)
     def link(name):
         return f"[{name}](https://github.com/{owner}/{name})"
-    return "\n\n".join(f"### {key}\n\n" + " · ".join(map(link,names))
+    def section(key, names):
+        links = " · ".join(map(link, names))
+        if key == "Project outlines":
+            return f"<details>\n<summary>Project outlines · {len(names)}</summary>\n\n{links}\n\n</details>"
+        return f"### {key}\n\n{links}"
+    return "\n\n".join(section(key, names)
                        for key,names in groups.items() if names)
 
 if __name__ == "__main__":
