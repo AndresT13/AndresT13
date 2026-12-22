@@ -2,9 +2,9 @@
 
 [All folders](../) · [Profile](../../)
 
-- [admissionTest](https://github.com/AndresT13/admissionTest)
-- [alianza-test](https://github.com/AndresT13/alianza-test)
-- [Makers](https://github.com/AndresT13/Makers)
-- [prueba](https://github.com/AndresT13/prueba)
-- [prueba-backend](https://github.com/AndresT13/prueba-backend)
-- [prueba-frontend](https://github.com/AndresT13/prueba-frontend)
+- [alianza-full-stack-test](https://github.com/AndresT13/alianza-full-stack-test)
+- [angular-challenge-frontend](https://github.com/AndresT13/angular-challenge-frontend)
+- [makers-backend](https://github.com/AndresT13/makers-backend)
+- [spring-boot-admission-test](https://github.com/AndresT13/spring-boot-admission-test)
+- [spring-boot-thymeleaf-backend](https://github.com/AndresT13/spring-boot-thymeleaf-backend)
+- [spring-security-jwt-example](https://github.com/AndresT13/spring-security-jwt-example)
