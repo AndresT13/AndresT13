@@ -8,6 +8,9 @@ on:
     paths: ['scripts/*.py', '.github/workflows/catalog.yml']
 permissions:
   contents: write
+concurrency:
+  group: public-catalog
+  cancel-in-progress: false
 jobs:
   refresh:
     if: github.repository == 'AndresT13/AndresT13' && github.ref == 'refs/heads/main'
@@ -15,6 +18,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Test folder generation and report line coverage
         if: hashFiles('scripts/test_catalog.py') != ''
         run: |
@@ -30,4 +35,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh public project directory'
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
