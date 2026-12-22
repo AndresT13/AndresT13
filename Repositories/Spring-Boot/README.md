@@ -5,6 +5,8 @@
 - [alianza-full-stack-test](https://github.com/AndresT13/alianza-full-stack-test)
 - [example-kafka](https://github.com/AndresT13/example-kafka)
 - [reactive-ticketing-platform](https://github.com/AndresT13/reactive-ticketing-platform)
+- [spring-ai-ticket-triage](https://github.com/AndresT13/spring-ai-ticket-triage)
+- [spring-batch-ticket-report](https://github.com/AndresT13/spring-batch-ticket-report)
 - [spring-boot-admission-test](https://github.com/AndresT13/spring-boot-admission-test)
 - [spring-boot-hexagonal-architecture](https://github.com/AndresT13/spring-boot-hexagonal-architecture)
 - [spring-boot-jpa-practice](https://github.com/AndresT13/spring-boot-jpa-practice)

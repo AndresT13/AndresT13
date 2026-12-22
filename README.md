@@ -29,15 +29,15 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 
 **[Browse all folders](https://github.com/AndresT13/AndresT13/tree/main/Repositories)** · [Java](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Java) · [Angular](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Angular) · [Unity](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Unity) · [Spring AI](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-AI) · [Spring Batch](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-Batch)
 
-61 public repositories, including this profile. Projects can appear in several folders.
+63 public repositories, including this profile. Projects can appear in several folders.
 
 | Folder | Repositories |
 | --- | ---: |
-| [📁 Java](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Java) | 20 |
-| [📁 Spring Boot](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-Boot) | 16 |
+| [📁 Java](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Java) | 22 |
+| [📁 Spring Boot](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-Boot) | 18 |
 | [📁 Spring WebFlux](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-WebFlux) | 6 |
-| [📁 Spring AI](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-AI) | 0 |
-| [📁 Spring Batch](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-Batch) | 0 |
+| [📁 Spring AI](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-AI) | 1 |
+| [📁 Spring Batch](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Spring-Batch) | 1 |
 | [📁 Angular](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Angular) | 8 |
 | [📁 Unity](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Unity) | 1 |
 | [📁 Kafka](https://github.com/AndresT13/AndresT13/tree/main/Repositories/Kafka) | 1 |

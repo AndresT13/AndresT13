@@ -2,4 +2,4 @@
 
 [All folders](../) · [Profile](../../)
 
-No public repositories in this category yet.
+- [spring-ai-ticket-triage](https://github.com/AndresT13/spring-ai-ticket-triage)

@@ -8,6 +8,8 @@
 - [makers-backend](https://github.com/AndresT13/makers-backend)
 - [quarkus-react-prestamos](https://github.com/AndresT13/quarkus-react-prestamos)
 - [reactive-ticketing-platform](https://github.com/AndresT13/reactive-ticketing-platform)
+- [spring-ai-ticket-triage](https://github.com/AndresT13/spring-ai-ticket-triage)
+- [spring-batch-ticket-report](https://github.com/AndresT13/spring-batch-ticket-report)
 - [spring-boot-admission-test](https://github.com/AndresT13/spring-boot-admission-test)
 - [spring-boot-hexagonal-architecture](https://github.com/AndresT13/spring-boot-hexagonal-architecture)
 - [spring-boot-jpa-practice](https://github.com/AndresT13/spring-boot-jpa-practice)
