@@ -13,6 +13,8 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 | [Reactive Ticketing Platform](https://github.com/AndresT13/reactive-ticketing-platform) | How reservations and asynchronous payments share inventory using WebFlux, DynamoDB and SQS. [Run locally](https://github.com/AndresT13/reactive-ticketing-platform/blob/main/docs/LOCAL_LAB.md) |
 | [Loan Management](https://github.com/AndresT13/quarkus-react-prestamos) | Follow a loan from simulation to disbursement through React, Quarkus and Oracle PL/SQL. |
 | [Hexagonal Spring Boot API](https://github.com/AndresT13/plantilla_hexagonal_spring_boot) | Explore how a user management API separates business logic from HTTP and persistence. |
+| [Kafka with Java](https://github.com/AndresT13/example-kafka) | Explore a Java 17 module built with Apache Kafka Clients. |
+| [Angular Forms](https://github.com/AndresT13/form-angular) | Run a form exercise in Angular 18 and TypeScript. |
 | [3D Game](https://github.com/AndresT13/VideoJuego3D-Unity) | Explore the Unity project or [play the WebGL build](https://andrest13.github.io/VideoJuego3D-Unity/). |
 
 ## Project directory
@@ -33,7 +35,7 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 
 ### Apache Kafka
 
-[curso-kafka-spring](https://github.com/AndresT13/curso-kafka-spring) · [example-kafka](https://github.com/AndresT13/example-kafka)
+[example-kafka](https://github.com/AndresT13/example-kafka)
 
 ### Quarkus and React
 
@@ -41,7 +43,7 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 
 ### Angular
 
-[Crud-Angular](https://github.com/AndresT13/Crud-Angular) · [SPA-Angular](https://github.com/AndresT13/SPA-Angular) · [Angular-user](https://github.com/AndresT13/Angular-user) · [form-angular](https://github.com/AndresT13/form-angular) · [Angular-Calculadora](https://github.com/AndresT13/Angular-Calculadora) · [Calcuadora-Angular](https://github.com/AndresT13/Calcuadora-Angular) · [ANGULAR](https://github.com/AndresT13/ANGULAR) · [Angular8C](https://github.com/AndresT13/Angular8C)
+[Crud-Angular](https://github.com/AndresT13/Crud-Angular) · [SPA-Angular](https://github.com/AndresT13/SPA-Angular) · [Angular-user](https://github.com/AndresT13/Angular-user) · [form-angular](https://github.com/AndresT13/form-angular) · [ANGULAR](https://github.com/AndresT13/ANGULAR) · [Angular8C](https://github.com/AndresT13/Angular8C)
 
 ### Unity
 
@@ -78,6 +80,13 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 ### Technical challenges
 
 [admissionTest](https://github.com/AndresT13/admissionTest) · [alianza-test](https://github.com/AndresT13/alianza-test) · [prueba-backend](https://github.com/AndresT13/prueba-backend) · [prueba-frontend](https://github.com/AndresT13/prueba-frontend) · [prueba_nexos](https://github.com/AndresT13/prueba_nexos)
+
+<details>
+<summary>Project outlines · 3</summary>
+
+[Angular-Calculadora](https://github.com/AndresT13/Angular-Calculadora) · [Calcuadora-Angular](https://github.com/AndresT13/Calcuadora-Angular) · [curso-kafka-spring](https://github.com/AndresT13/curso-kafka-spring)
+
+</details>
 
 <!-- directory:end -->
 
