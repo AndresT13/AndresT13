@@ -19,6 +19,10 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 
 [Java](#java-and-spring-boot) · [WebFlux](#spring-webflux) · [Kafka](#apache-kafka) · [Angular](#angular) · [Unity](#unity)
 
+[Spring AI](https://github.com/search?q=user%3AAndresT13+is%3Apublic+spring-ai&type=repositories) · [Spring Batch](https://github.com/search?q=user%3AAndresT13+is%3Apublic+spring-batch&type=repositories) · [All public repositories](https://github.com/AndresT13?tab=repositories&type=public)
+
+<!-- directory:start -->
+
 ### Java and Spring Boot
 
 [plantilla_hexagonal_spring_boot](https://github.com/AndresT13/plantilla_hexagonal_spring_boot) · [plantilla_spring_boot](https://github.com/AndresT13/plantilla_spring_boot) · [SpringBootAPIREST](https://github.com/AndresT13/SpringBootAPIREST) · [Spring-Boot-App](https://github.com/AndresT13/Spring-Boot-App) · [ProcedureSpring-Boot](https://github.com/AndresT13/ProcedureSpring-Boot) · [prueba-backend-thymeleaft](https://github.com/AndresT13/prueba-backend-thymeleaft)
@@ -74,6 +78,8 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 ### Technical challenges
 
 [admissionTest](https://github.com/AndresT13/admissionTest) · [alianza-test](https://github.com/AndresT13/alianza-test) · [prueba-backend](https://github.com/AndresT13/prueba-backend) · [prueba-frontend](https://github.com/AndresT13/prueba-frontend) · [prueba_nexos](https://github.com/AndresT13/prueba_nexos)
+
+<!-- directory:end -->
 
 [Back to directory](#project-directory)
 
