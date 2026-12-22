@@ -13,7 +13,7 @@ FOLDERS = {
     "Spring-WebFlux": [1436604717,864704104,864705323,866786382,800080996,835982403],
     "Spring-AI": [],
     "Spring-Batch": [],
-    "Angular": [1443688500,336075703,895777546,907619724,348863578,909390542,212462409],
+    "Angular": [831511784,1443688500,336075703,895777546,907619724,348863578,909390542,212462409],
     "Unity": [310663413],
     "Kafka": [816420715],
     "Quarkus": [1486432519],
@@ -68,6 +68,8 @@ def classify(rows):
             raise ValueError("Invalid name")
         if r["archived"]:
             groups["Archived"].add(name)
+            if r["id"] in FOLDERS["Empty"]:
+                groups["Empty"].add(name)
             continue
         keys = {k for k, ids in FOLDERS.items() if r["id"] in ids}
         if not keys or keys.isdisjoint({"Outlines", "Empty", "Documentation"}):
