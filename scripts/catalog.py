@@ -1,8 +1,9 @@
 """Build public folder indexes. Stable numeric IDs survive repository renames."""
 import json
+import os
 import re
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 OWNER = "AndresT13"
 BASE = f"https://github.com/{OWNER}"
@@ -49,7 +50,10 @@ def fetch():
     rows = []
     for page in range(1, 101):
         url = f"https://api.github.com/users/{OWNER}/repos?type=owner&per_page=100&page={page}"
-        with urlopen(url, timeout=20) as response:
+        request = Request(url, headers={"Accept": "application/vnd.github+json"})
+        if token := os.getenv("GH_TOKEN"):
+            request.add_unredirected_header("Authorization", "Bearer " + token)
+        with urlopen(request, timeout=20) as response:
             batch = json.load(response)
         rows.extend(batch)
         if len(batch) < 100:
