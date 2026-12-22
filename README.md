@@ -12,7 +12,7 @@ I build APIs and event-driven services with Java and Spring Boot, and web applic
 | --- | --- |
 | [Reactive Ticketing Platform](https://github.com/AndresT13/reactive-ticketing-platform) | How reservations and asynchronous payments share inventory using WebFlux, DynamoDB and SQS. [Run locally](https://github.com/AndresT13/reactive-ticketing-platform/blob/main/docs/LOCAL_LAB.md) |
 | [Loan Management](https://github.com/AndresT13/quarkus-react-prestamos) | Follow a loan from simulation to disbursement through React, Quarkus and Oracle PL/SQL. |
-| [Hexagonal Spring Boot API](https://github.com/AndresT13/plantilla_hexagonal_spring_boot) | Explore how a user management API separates business logic from HTTP and persistence. |
+| [Hexagonal Spring Boot API](https://github.com/AndresT13/spring-boot-hexagonal-architecture) | Explore how a user management API separates business logic from HTTP and persistence. |
 | [Kafka with Java](https://github.com/AndresT13/example-kafka) | Explore a Java 17 module built with Apache Kafka Clients. |
 | [Angular Forms](https://github.com/AndresT13/form-angular) | Run a form exercise in Angular 18 and TypeScript. |
 | [3D Game](https://github.com/AndresT13/VideoJuego3D-Unity) | Explore the Unity project or [play the WebGL build](https://andrest13.github.io/VideoJuego3D-Unity/). |
