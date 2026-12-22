@@ -1,0 +1,20 @@
+# Project outlines
+
+[All folders](../) · [Profile](../../)
+
+- [ANGULAR](https://github.com/AndresT13/ANGULAR)
+- [Angular-Calculadora](https://github.com/AndresT13/Angular-Calculadora)
+- [Angular8C](https://github.com/AndresT13/Angular8C)
+- [app_ionic](https://github.com/AndresT13/app_ionic)
+- [Calcuadora-Angular](https://github.com/AndresT13/Calcuadora-Angular)
+- [curso-kafka-spring](https://github.com/AndresT13/curso-kafka-spring)
+- [e-commerce](https://github.com/AndresT13/e-commerce)
+- [FinalBootcamp](https://github.com/AndresT13/FinalBootcamp)
+- [JS-2019](https://github.com/AndresT13/JS-2019)
+- [prueba-backend-thymeleaft](https://github.com/AndresT13/prueba-backend-thymeleaft)
+- [prueba_nexos](https://github.com/AndresT13/prueba_nexos)
+- [Restaurant-final](https://github.com/AndresT13/Restaurant-final)
+- [SPA-Angular](https://github.com/AndresT13/SPA-Angular)
+- [spotify-app](https://github.com/AndresT13/spotify-app)
+- [Spring-Boot-App](https://github.com/AndresT13/Spring-Boot-App)
+- [wordpress](https://github.com/AndresT13/wordpress)
